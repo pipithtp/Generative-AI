@@ -1,0 +1,21 @@
+No,Question,Faithfulness,Answer_Relevance,Context_Recall,Answer
+1,What does RAG combine?,1.000,0.800,0.800,RAG combines an information retriever with a generative LLM.
+2,When does RAG fetch external documents?,1.000,0.800,0.800,"According to Source 1: doc_rag_intro, chunk 0, RAG fetches relevant external documents at inference time."
+3,How does recursive character splitting divide text?,0.000,0.200,0.800,"According to the context, recursive character splitting divides text along paragraphs and sentences."
+4,What overlap percentage preserves context across boundaries?,0.500,0.500,0.800,The overlap percentage that preserves context across chunk boundaries is 10 to 15 percent.
+5,What does HyDE ask the LLM to write first?,0.500,0.500,0.600,HyDE asks the LLM to write a hypothetical answer passage first.
+6,Why does HyDE embed a synthetic passage?,0.000,0.000,0.600,I don't have enough information to answer that.
+7,What two retrieval methods does hybrid search blend?,0.900,0.900,0.800,Hybrid search blends two retrieval methods: sparse keyword matching via BM25 and dense vector similarity search.
+8,What is BM25 best at matching?,1.000,0.200,0.800,"According to the provided context, BM25 excels at exact technical terms and IDs."
+9,What do dense embeddings capture in hybrid search?,0.900,0.800,0.800,Dense embeddings in hybrid search capture semantic intent.
+10,What models are used for reranking?,0.000,0.000,0.800,I don't have enough information to answer that.
+11,On what scale does reranking score candidate chunks?,0.800,0.500,0.800,Reranking scores candidate chunks from 0 to 10.
+12,When is reranking applied in the pipeline?,1.000,1.000,0.800,Reranking is applied after initial top-k retrieval.
+13,How many core metrics are used in RAG evaluation?,1.000,1.000,0.800,There are 4 core metrics used in RAG evaluation:   1. Context Precision 2. Context Recall 3. Faithfulness 4. Answer Relevance
+14,Which metric prevents hallucination in RAG evaluation?,0.500,0.800,0.600,Faithfulness to prevent hallucination in RAG evaluation.
+15,What does Answer Relevance verify?,1.000,0.800,0.800,Answer Relevance verifies that the response actually solves the user's question.
+16,What are the two retrieval quality metrics in RAG evaluation?,0.900,0.000,0.800,"I don't have enough information to answer that. The provided context mentions Context Precision, Context Recall, Faithfulness, and Answer Relevance, but it does not specifically mention retrieval quality metrics."
+17,Why does RAG avoid relying purely on parametric weights?,0.800,0.600,0.900,"According to Source 2, RAG avoids relying purely on parametric weights because it instead ""fetches relevant external documents at inference time"", implying that this approach allows for more flexibility or additional information."
+18,What is the purpose of chunking long documents?,0.900,0.800,0.600,"According to the context, the purpose of chunking long documents is to split them into smaller semantic units."
+19,How does reranking help the final prompt?,0.600,0.800,0.800,"Reranking improves precision by scoring each candidate from 0 to 10, which helps to refine the final prompt before injecting context into it."
+20,What does hybrid search use for sparse keyword matching?,0.200,0.000,0.800,BM25.
