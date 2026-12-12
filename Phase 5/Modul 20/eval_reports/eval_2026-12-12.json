@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "faithfulness": 1.0,
+    "answer_relevance": 0.0,
+    "hallucination": 0.0,
+    "n": 3
+  },
+  "results": [
+    {
+      "question": "Apa itu FastAPI?",
+      "faithfulness": 1.0,
+      "answer_relevance": 0.0,
+      "hallucination": 0.0
+    },
+    {
+      "question": "Apa itu FastAPI?",
+      "faithfulness": 1.0,
+      "answer_relevance": 0.0,
+      "hallucination": 0.0
+    },
+    {
+      "question": "Apa itu FastAPI?",
+      "faithfulness": 1.0,
+      "answer_relevance": 0.0,
+      "hallucination": 0.0
+    }
+  ]
+}
