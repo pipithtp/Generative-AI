@@ -1,0 +1,4 @@
+**/secrets.toml
+**/chroma_perf_db/
+**/*.db
+**/*.sqlite3

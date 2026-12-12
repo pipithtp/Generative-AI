@@ -1,0 +1,12 @@
+[
+  {
+    "model": "llama3.2:3b",
+    "faithfulness": 0.92,
+    "latency_s": 1.4
+  },
+  {
+    "model": "qwen2.5:3b",
+    "faithfulness": 0.96,
+    "latency_s": 1.6
+  }
+]
