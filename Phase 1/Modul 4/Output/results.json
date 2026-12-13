@@ -1,0 +1,11 @@
+{
+  "model": "qwen2.5:3b",
+  "benchmark": "MMLU",
+  "scores": {
+    "science": 0.91,
+    "math": 0.88,
+    "history": 0.85
+  },
+  "total_samples": 14042,
+  "timestamp": "2026-12-13T09:30:00Z"
+}

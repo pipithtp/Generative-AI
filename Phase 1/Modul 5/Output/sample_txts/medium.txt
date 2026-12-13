@@ -1,0 +1,1 @@
+Pandas builds on NumPy. It handles tabular data easily.

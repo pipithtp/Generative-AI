@@ -1,0 +1,4 @@
+prompt,model,tokens,latency_ms
+What is RAG?,qwen2.5:3b,312,410
+Explain embeddings,qwen2.5:3b,498,580
+What is RAG?,llama3.2:3b,287,360

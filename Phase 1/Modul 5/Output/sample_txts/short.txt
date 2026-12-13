@@ -1,0 +1,1 @@
+NumPy is fast.

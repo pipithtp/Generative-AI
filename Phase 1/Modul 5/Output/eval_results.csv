@@ -1,0 +1,7 @@
+prompt,model,response,latency_ms,score
+What is a transformer?,qwen2.5:3b,"[qwen2.5:3b] Answer to: What is a transformer? (covers attention, retrieval, generation, training, weights, model)",544.7731820369331,1.0
+What is a transformer?,llama3.2:3b,"[llama3.2:3b] Answer to: What is a transformer? (covers attention, retrieval, generation, training, weights, model)",551.6574934023071,1.0
+Define RAG,qwen2.5:3b,"[qwen2.5:3b] Answer to: Define RAG (covers attention, retrieval, generation, training, weights, model)",503.52831573923334,1.0
+Define RAG,llama3.2:3b,"[llama3.2:3b] Answer to: Define RAG (covers attention, retrieval, generation, training, weights, model)",362.1257317392848,1.0
+What is fine-tuning?,qwen2.5:3b,"[qwen2.5:3b] Answer to: What is fine-tuning? (covers attention, retrieval, generation, training, weights, model)",639.0272598032261,1.0
+What is fine-tuning?,llama3.2:3b,"[llama3.2:3b] Answer to: What is fine-tuning? (covers attention, retrieval, generation, training, weights, model)",388.57182694706853,1.0

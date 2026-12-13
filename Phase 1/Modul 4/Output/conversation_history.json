@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "Hello!"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi Pipit! How can I help with Python File I/O?"
+  }
+]

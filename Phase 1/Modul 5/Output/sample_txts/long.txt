@@ -1,0 +1,1 @@
+Vector databases store embeddings. Semantic search finds nearest neighbours. Cosine similarity measures angle.
